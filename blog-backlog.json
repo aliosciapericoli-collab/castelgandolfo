@@ -45,22 +45,10 @@
     "cassetta-postale-1820",
     "dicembre-natale-borgo",
     "villa-cybo-focus",
-    "gennaio-freddo-lago"
+    "gennaio-freddo-lago",
+    "papa-pio-xi-lateran"
   ],
   "queue": [
-    {
-      "slug": "papa-pio-xi-lateran",
-      "category": "storia",
-      "cat_label": "Storia · Ville Pontificie",
-      "title_it": "1929 — i Patti Lateranensi",
-      "subtitle_it": "e le alternative scartate.",
-      "title_en": "1929 — the Lateran Pacts",
-      "subtitle_en": "and the rejected alternatives.",
-      "hook_it": "Villa Farnese o Villa Doria Pamphilj? Il negoziato del 1929 avrebbe potuto cambiare tutto. Perché prevalse Castel Gandolfo.",
-      "hook_en": "Villa Farnese or Villa Doria Pamphilj? The 1929 negotiation could have changed everything. Why Castel Gandolfo prevailed.",
-      "image_prompt": "editorial photography, warm palette, no people, vintage typewriter and old parchment with wax seal on wooden library desk, warm reading lamp light, historical archive atmosphere",
-      "reading_min": 7
-    },
     {
       "slug": "sfollati-guerra-ville-pontificie",
       "category": "focus",
@@ -179,5 +167,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "guida"
+  "last_published_category": "storia"
 }
