@@ -46,22 +46,10 @@
     "dicembre-natale-borgo",
     "villa-cybo-focus",
     "gennaio-freddo-lago",
-    "papa-pio-xi-lateran"
+    "papa-pio-xi-lateran",
+    "sfollati-guerra-ville-pontificie"
   ],
   "queue": [
-    {
-      "slug": "sfollati-guerra-ville-pontificie",
-      "category": "focus",
-      "cat_label": "Focus · Novecento",
-      "title_it": "Dodicimila sfollati",
-      "subtitle_it": "le Ville Pontificie nel 1944.",
-      "title_en": "Twelve thousand refugees",
-      "subtitle_en": "the Papal Villas in 1944.",
-      "hook_it": "Le Ville Pontificie come ospedale, dormitorio, sala parto. La pagina più umana della storia contemporanea di Castel Gandolfo.",
-      "hook_en": "The Papal Villas as hospital, dormitory, delivery room. The most human page of Castel Gandolfo's contemporary history.",
-      "image_prompt": "editorial photography, warm palette, no people, empty vaulted stone corridor inside historic italian palace, warm side light, textured walls, contemplative memorial atmosphere",
-      "reading_min": 8
-    },
     {
       "slug": "cammino-pellegrino-albano",
       "category": "guida",
@@ -167,5 +155,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "storia"
+  "last_published_category": "focus"
 }
