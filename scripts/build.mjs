@@ -16,7 +16,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { execSync } from 'node:child_process';
+import { execFileSync } from 'node:child_process';
 import crypto from 'node:crypto';
 
 const ROOT = process.cwd();
@@ -87,10 +87,10 @@ function shallowSet() {
 }
 function gitDate(rel, first) {
   try {
-    const cmd = first
-      ? `git log --diff-filter=A --format="%H %aI" -- "${rel}"`
-      : `git log -1 --format="%H %aI" -- "${rel}"`;
-    const lines = execSync(cmd, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim().split('\n').filter(Boolean);
+    const args = first
+      ? ['log', '--diff-filter=A', '--format=%H %aI', '--', rel]
+      : ['log', '-1', '--format=%H %aI', '--', rel];
+    const lines = execFileSync('git', args, { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim().split('\n').filter(Boolean);
     const line = first ? lines[lines.length - 1] : lines[0];
     if (!line) return null;
     const [sha, d] = line.split(' ');
