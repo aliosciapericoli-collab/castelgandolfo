@@ -47,22 +47,10 @@
     "villa-cybo-focus",
     "gennaio-freddo-lago",
     "papa-pio-xi-lateran",
-    "sfollati-guerra-ville-pontificie"
+    "sfollati-guerra-ville-pontificie",
+    "cammino-pellegrino-albano"
   ],
   "queue": [
-    {
-      "slug": "cammino-pellegrino-albano",
-      "category": "guida",
-      "cat_label": "Guide · Cammini",
-      "title_it": "A piedi da Roma",
-      "subtitle_it": "il cammino Roma-Castel Gandolfo.",
-      "title_en": "On foot from Rome",
-      "subtitle_en": "the Rome-Castel Gandolfo walk.",
-      "hook_it": "Trenta chilometri sull'Appia Antica per arrivare al lago come i pellegrini di quattrocento anni fa. Tappe, dislivello, dove dormire.",
-      "hook_en": "Thirty kilometres on the Ancient Appian Way to reach the lake as pilgrims did four hundred years ago. Stages, elevation, where to sleep.",
-      "image_prompt": "editorial photography, warm palette, no people, ancient roman appian way road with original basalt paving stones, umbrella pines lining the path, warm morning light, timeless atmosphere",
-      "reading_min": 8
-    },
     {
       "slug": "gandolfi-1200-castello",
       "category": "storia",
@@ -155,5 +143,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "focus"
+  "last_published_category": "guida"
 }
