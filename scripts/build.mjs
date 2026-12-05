@@ -387,7 +387,7 @@ async function main() {
           datePublished: pg.published || undefined,
           dateModified: pg.modified || pg.published || undefined,
           author: { '@type': 'Organization', name: pg.lang === 'en' ? 'castelgandolfo.eu editorial team' : 'Redazione castelgandolfo.eu', url: SITE + '/' },
-          publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE + '/', logo: { '@type': 'ImageObject', url: `${SITE}/favicon.svg` } },
+          publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE + '/', logo: { '@type': 'ImageObject', url: `${SITE}/assets/brand/castelgandolfo-logo-512.png`, width: 512, height: 512 } },
           isPartOf: { '@type': 'Blog', name: 'Magazine', url: absUrl(blogPath) }
         }, {
           '@context': 'https://schema.org',
