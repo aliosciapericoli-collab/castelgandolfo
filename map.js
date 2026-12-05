@@ -132,6 +132,20 @@
       .then(function () {
         if (!L.maplibreGL) throw new Error('maplibre-gl-leaflet non disponibile');
         var layer = L.maplibreGL({ style: isDark() ? STYLE_DARK : STYLE_LIGHT, attribution: ATTRIBUTION }).addTo(map);
+        // Etichette in italiano (gli stili OpenFreeMap usano i nomi inglesi dove esistono)
+        try {
+          var gl = layer.getMaplibreMap();
+          var localize = function () {
+            (gl.getStyle().layers || []).forEach(function (ly) {
+              if (ly.type === 'symbol' && ly.layout && ly.layout['text-field'] &&
+                  JSON.stringify(ly.layout['text-field']).indexOf('name') !== -1) {
+                gl.setLayoutProperty(ly.id, 'text-field', ['coalesce', ['get', 'name:it'], ['get', 'name']]);
+              }
+            });
+          };
+          gl.on('style.load', localize);
+          if (gl.isStyleLoaded()) localize();
+        } catch (e) {}
         // Segue il cambio di tema chiaro/scuro del sito
         new MutationObserver(function () {
           try { layer.getMaplibreMap().setStyle(isDark() ? STYLE_DARK : STYLE_LIGHT); } catch (e) {}
