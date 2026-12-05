@@ -1,0 +1,386 @@
+{
+ "blog.html": {
+  "published": "2026-08-07",
+  "modified": "2026-12-05"
+ },
+ "blog/angelus-domeniche-2026.html": {
+  "published": "2026-08-13",
+  "modified": "2026-10-09"
+ },
+ "blog/benedetto-xvi-ultime-settimane.html": {
+  "published": "2026-10-25",
+  "modified": "2026-10-25"
+ },
+ "blog/borgo-laudato-si-focus.html": {
+  "published": "2026-10-05",
+  "modified": "2026-10-09"
+ },
+ "blog/cammino-pellegrino-albano.html": {
+  "published": "2026-12-05",
+  "modified": "2026-12-05"
+ },
+ "blog/cassetta-postale-1820.html": {
+  "published": "2026-11-13",
+  "modified": "2026-11-13"
+ },
+ "blog/chiesa-bernini-focus.html": {
+  "published": "2026-09-21",
+  "modified": "2026-10-09"
+ },
+ "blog/clemente-viii-fine-savelli.html": {
+  "published": "2026-09-09",
+  "modified": "2026-10-09"
+ },
+ "blog/concerti-estate-2026-lago.html": {
+  "published": "2026-11-01",
+  "modified": "2026-11-01"
+ },
+ "blog/criptoportico-domiziano-segreto.html": {
+  "published": "2026-08-12",
+  "modified": "2026-10-09"
+ },
+ "blog/dicembre-natale-borgo.html": {
+  "published": "2026-11-17",
+  "modified": "2026-11-17"
+ },
+ "blog/domiziano-personaggio.html": {
+  "published": "2026-11-09",
+  "modified": "2026-11-09"
+ },
+ "blog/emissario-romano-tunnel.html": {
+  "published": "2026-08-25",
+  "modified": "2026-10-09"
+ },
+ "blog/escursioni-monte-cavo.html": {
+  "published": "2026-10-01",
+  "modified": "2026-10-09"
+ },
+ "blog/ferragosto-lago-albano.html": {
+  "published": "2026-09-01",
+  "modified": "2026-10-09"
+ },
+ "blog/fraschette-tradizione.html": {
+  "published": "2026-11-05",
+  "modified": "2026-11-05"
+ },
+ "blog/gennaio-freddo-lago.html": {
+  "published": "2026-11-25",
+  "modified": "2026-11-25"
+ },
+ "blog/lago-albano-vulcanico.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "blog/lago-vulcanico-geologia.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "blog/madonna-del-lago-paolo-vi.html": {
+  "published": "2026-10-17",
+  "modified": "2026-10-17"
+ },
+ "blog/meteo-microclima-lago.html": {
+  "published": "2026-09-29",
+  "modified": "2026-10-09"
+ },
+ "blog/musei-vaticani-castel-gandolfo.html": {
+  "published": "2026-10-29",
+  "modified": "2026-10-29"
+ },
+ "blog/novembre-borgo-vuoto.html": {
+  "published": "2026-10-13",
+  "modified": "2026-10-13"
+ },
+ "blog/ottobre-castagne-castelli.html": {
+  "published": "2026-09-17",
+  "modified": "2026-10-09"
+ },
+ "blog/papa-pio-xi-lateran.html": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29"
+ },
+ "blog/pesche-castel-gandolfo.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "blog/pesche-castelgandolfo.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "blog/propaganda-fide-1944.html": {
+  "published": "2026-09-25",
+  "modified": "2026-10-09"
+ },
+ "blog/ritorno-papa-leone-xiv.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "blog/sagra-pesca-storia-2026.html": {
+  "published": "2026-08-29",
+  "modified": "2026-10-09"
+ },
+ "blog/settembre-castel-gandolfo.html": {
+  "published": "2026-08-17",
+  "modified": "2026-10-09"
+ },
+ "blog/sfollati-guerra-ville-pontificie.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01"
+ },
+ "blog/specola-vaticana-focus.html": {
+  "published": "2026-08-21",
+  "modified": "2026-10-09"
+ },
+ "blog/trenino-ville-pontificie-esperienza.html": {
+  "published": "2026-09-13",
+  "modified": "2026-10-09"
+ },
+ "blog/urbano-viii-primo-soggiorno.html": {
+  "published": "2026-10-09",
+  "modified": "2026-10-09"
+ },
+ "blog/villa-barberini-giardini-focus.html": {
+  "published": "2026-09-05",
+  "modified": "2026-10-09"
+ },
+ "blog/villa-cybo-focus.html": {
+  "published": "2026-11-21",
+  "modified": "2026-11-21"
+ },
+ "blog/ville-pontificie-storia.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "blog/vino-castelli-romani-guida.html": {
+  "published": "2026-10-21",
+  "modified": "2026-10-21"
+ },
+ "blog/weekend-castel-gandolfo.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "come-arrivare.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "contatti.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "cosa-vedere.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "dove-dormire.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "dove-mangiare.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/blog.html": {
+  "published": "2026-08-07",
+  "modified": "2026-12-05"
+ },
+ "en/blog/1596-fief-lost-debt.html": {
+  "published": "2026-09-09",
+  "modified": "2026-11-25"
+ },
+ "en/blog/angelus-sundays-2026.html": {
+  "published": "2026-08-13",
+  "modified": "2026-11-25"
+ },
+ "en/blog/apostolic-palace-museum.html": {
+  "published": "2026-10-29",
+  "modified": "2026-11-25"
+ },
+ "en/blog/benedict-xvi-last-flight-2013.html": {
+  "published": "2026-10-25",
+  "modified": "2026-11-25"
+ },
+ "en/blog/bernini-church-san-tommaso.html": {
+  "published": "2026-09-21",
+  "modified": "2026-11-25"
+ },
+ "en/blog/borgo-laudato-si-integral-ecology.html": {
+  "published": "2026-10-05",
+  "modified": "2026-11-25"
+ },
+ "en/blog/castel-gandolfo-in-november.html": {
+  "published": "2026-10-13",
+  "modified": "2026-11-25"
+ },
+ "en/blog/castel-gandolfo-peaches.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/blog/castelli-romani-wine-guide.html": {
+  "published": "2026-10-21",
+  "modified": "2026-11-25"
+ },
+ "en/blog/christmas-castel-gandolfo.html": {
+  "published": "2026-11-17",
+  "modified": "2026-11-25"
+ },
+ "en/blog/climbing-monte-cavo-via-sacra.html": {
+  "published": "2026-10-01",
+  "modified": "2026-11-25"
+ },
+ "en/blog/crater-microclimate-castel-gandolfo.html": {
+  "published": "2026-09-29",
+  "modified": "2026-11-25"
+ },
+ "en/blog/domitian-emperor-albanum.html": {
+  "published": "2026-11-09",
+  "modified": "2026-11-25"
+ },
+ "en/blog/domitians-cryptoporticus.html": {
+  "published": "2026-08-12",
+  "modified": "2026-11-25"
+ },
+ "en/blog/ferragosto-lake-albano.html": {
+  "published": "2026-09-01",
+  "modified": "2026-11-25"
+ },
+ "en/blog/first-postbox-1820.html": {
+  "published": "2026-11-13",
+  "modified": "2026-11-25"
+ },
+ "en/blog/fraschette-castelli-romani.html": {
+  "published": "2026-11-05",
+  "modified": "2026-11-25"
+ },
+ "en/blog/january-lake-albano.html": {
+  "published": "2026-11-25",
+  "modified": "2026-11-25"
+ },
+ "en/blog/lateran-pacts-1929.html": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29"
+ },
+ "en/blog/madonna-of-the-lake-paul-vi.html": {
+  "published": "2026-10-17",
+  "modified": "2026-11-25"
+ },
+ "en/blog/october-chestnuts-castelli-romani.html": {
+  "published": "2026-09-17",
+  "modified": "2026-11-25"
+ },
+ "en/blog/papal-villas-tourist-train.html": {
+  "published": "2026-09-13",
+  "modified": "2026-11-25"
+ },
+ "en/blog/peach-festival-90th-2026.html": {
+  "published": "2026-08-29",
+  "modified": "2026-11-25"
+ },
+ "en/blog/pope-leo-xiv-return.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/blog/propaganda-fide-bombing-1944.html": {
+  "published": "2026-09-25",
+  "modified": "2026-11-25"
+ },
+ "en/blog/roman-emissary-398-bc.html": {
+  "published": "2026-08-25",
+  "modified": "2026-11-25"
+ },
+ "en/blog/rome-castel-gandolfo-on-foot.html": {
+  "published": "2026-12-05",
+  "modified": "2026-12-05"
+ },
+ "en/blog/september-castel-gandolfo.html": {
+  "published": "2026-08-17",
+  "modified": "2026-11-25"
+ },
+ "en/blog/spring-1626-urban-viii.html": {
+  "published": "2026-10-09",
+  "modified": "2026-11-25"
+ },
+ "en/blog/summer-2026-on-the-lake.html": {
+  "published": "2026-11-01",
+  "modified": "2026-11-25"
+ },
+ "en/blog/twelve-thousand-refugees-1944.html": {
+  "published": "2026-12-01",
+  "modified": "2026-12-01"
+ },
+ "en/blog/vatican-observatory-focus.html": {
+  "published": "2026-08-21",
+  "modified": "2026-11-25"
+ },
+ "en/blog/villa-barberini-terrace-gardens.html": {
+  "published": "2026-09-05",
+  "modified": "2026-11-25"
+ },
+ "en/blog/villa-cybo-papal-villas.html": {
+  "published": "2026-11-21",
+  "modified": "2026-11-25"
+ },
+ "en/blog/volcanic-lake-geology.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/contact.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/events.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/historic-villas.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "en/how-to-get-there.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/index.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/lake.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/stories-anecdotes.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "en/what-to-see.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/where-to-eat.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "en/where-to-stay.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "eventi.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "index.html": {
+  "published": "2026-08-07",
+  "modified": "2026-08-07"
+ },
+ "lago.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "storie-aneddoti.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ },
+ "ville-storiche.html": {
+  "published": "2026-08-07",
+  "modified": "2026-10-09"
+ }
+}

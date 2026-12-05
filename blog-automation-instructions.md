@@ -32,6 +32,15 @@ Crea `/home/user/workspace/castel-gandolfo-site/blog/<slug>.html` seguendo ESATT
 - Path immagine: `../assets/images/blog-<slug>.png`
 - Language switch link: `../en/blog/<slug-en>.html` (usa lo stesso slug della versione EN)
 
+**SEO (obbligatorio quando l'item ha `seo_keyword`):**
+- La parola chiave (o una sua forma naturale) deve comparire nel `<title>`, nell'h1, nella meta description e nella prima frase dell'articolo; una variante in almeno un h2.
+- `<title>` massimo 60 caratteri, nella forma `<Titolo> | Castel Gandolfo`.
+- Rispondi subito alla domanda implicita della ricerca nel primo paragrafo (orari, prezzi, regole, tempi): niente introduzioni generiche.
+- Almeno 2 link interni pertinenti verso le pagine principali (cosa-vedere, lago, dove-mangiare, dove-dormire, come-arrivare, eventi) e 1 verso un altro articolo del blog.
+- Fatti pratici (prezzi, orari, regole) solo se verificati su fonte ufficiale citata; se non sono verificabili, non scriverli.
+- NON aggiungere canonical, hreflang, tag og:/twitter: né JSON-LD: li genera automaticamente il build su Vercel (`scripts/build.mjs`) a ogni pubblicazione, insieme a sitemap, feed RSS e immagini WebP.
+- NON modificare `vercel.json`, `package.json`, `scripts/`, `seo/` né i file `.webp`/`-og.jpg` in `assets/images/`.
+
 Il link alla versione EN va aggiornato allo slug inglese equivalente (di solito lo slug italiano tradotto, es: `criptoportico-domiziano-segreto` → `domitians-cryptoporticus-secret`).
 
 ### 4. Scrivi la versione EN

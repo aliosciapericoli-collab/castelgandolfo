@@ -7,7 +7,8 @@
       "attualita",
       "guida",
       "focus"
-    ]
+    ],
+    "seo_note": "Le voci con seo_keyword nascono dall'analisi delle ricerche Google (dic. 2026): usare la parola chiave come indicato nella sezione SEO delle istruzioni."
   },
   "published_slugs": [
     "weekend-castel-gandolfo",
@@ -52,6 +53,20 @@
   ],
   "queue": [
     {
+      "slug": "lago-albano-sicurezza-bagno",
+      "category": "focus",
+      "cat_label": "Focus · Lago",
+      "seo_keyword": "lago di castel gandolfo pericoloso",
+      "title_it": "Il Lago Albano è pericoloso?",
+      "subtitle_it": "profondità, acqua fredda e regole per un bagno sicuro.",
+      "title_en": "Is Lake Albano dangerous?",
+      "subtitle_en": "depth, cold water and rules for a safe swim.",
+      "hook_it": "Niente onde né correnti, ma un cratere profondo 168 metri. Cosa sapere prima di entrare in acqua, con le regole dell'ordinanza e i consigli pratici.",
+      "hook_en": "No waves or currents, but a crater 168 metres deep. What to know before you get in the water, with the bathing rules and practical advice.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, calm volcanic crater lake shore in early morning, clear shallow water turning deep blue, wooden pier, soft mist",
+      "reading_min": 6
+    },
+    {
       "slug": "gandolfi-1200-castello",
       "category": "storia",
       "cat_label": "Storia · Medioevo",
@@ -63,6 +78,61 @@
       "hook_en": "How a family of Genoese merchants gave their name to a village in Lazio. And what remains today of their castle.",
       "image_prompt": "editorial photography, warm palette, no people, medieval fortress ruins on hilltop at golden hour, textured stone walls, cypress trees, evocative atmospheric perspective",
       "reading_min": 6
+    },
+    {
+      "slug": "papa-leone-castel-gandolfo-visita",
+      "category": "attualita",
+      "cat_label": "Attualità · Papa",
+      "seo_keyword": "papa leone xiv castel gandolfo",
+      "title_it": "Leone XIV a Castel Gandolfo",
+      "subtitle_it": "come vedere il Papa, Angelus e soggiorni.",
+      "title_en": "Leo XIV in Castel Gandolfo",
+      "subtitle_en": "how to see the Pope, Angelus and stays.",
+      "hook_it": "Il ritorno dei Papi al borgo: quando Leone XIV è a Castel Gandolfo, dove si tiene l'Angelus, come arrivare in piazza e cosa resta aperto ai visitatori.",
+      "hook_en": "The Popes are back in town: when Leo XIV stays in Castel Gandolfo, where the Angelus is held, how to reach the square and what stays open to visitors.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, baroque square with fountain and papal palace facade at morning light, empty, soft shadows",
+      "reading_min": 6
+    },
+    {
+      "slug": "castel-gandolfo-in-un-giorno",
+      "category": "guida",
+      "cat_label": "Guide · Itinerari",
+      "seo_keyword": "castel gandolfo cosa vedere in un giorno",
+      "title_it": "Castel Gandolfo in un giorno",
+      "subtitle_it": "l'itinerario a piedi, ora per ora.",
+      "title_en": "Castel Gandolfo in one day",
+      "subtitle_en": "the walking itinerary, hour by hour.",
+      "hook_it": "Dal treno al tramonto sul cratere: Palazzo Apostolico, giardini, piazza del Bernini, pranzo e discesa al lago. Tempi, biglietti e varianti per una giornata sola.",
+      "hook_en": "From the train to sunset over the crater: Apostolic Palace, gardens, Bernini's square, lunch and the walk down to the lake. Times, tickets and options for a single day.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, hilltop village street with stone houses opening onto a view of a crater lake, afternoon light",
+      "reading_min": 8
+    },
+    {
+      "slug": "belvedere-terrazza-panoramica",
+      "category": "focus",
+      "cat_label": "Focus · Belvedere",
+      "title_it": "Il Belvedere del Palazzo",
+      "subtitle_it": "la vista che i Papi guardavano.",
+      "title_en": "The Palace Belvedere",
+      "subtitle_en": "the view the Popes looked at.",
+      "hook_it": "Il lago, i Castelli, il mare in fondo all'orizzonte. Cosa vedeva chi si affacciava dalla terrazza papale.",
+      "hook_en": "The lake, the Castelli, the sea on the far horizon. What one saw from the papal terrace.",
+      "image_prompt": "editorial photography, warm palette, no people, panoramic view from historic terrace over Lake Albano at sunset, distant Rome skyline, warm evening light, italian countryside",
+      "reading_min": 5
+    },
+    {
+      "slug": "parcheggi-castel-gandolfo",
+      "category": "guida",
+      "cat_label": "Guide · Pratico",
+      "seo_keyword": "castel gandolfo dove parcheggiare",
+      "title_it": "Dove parcheggiare a Castel Gandolfo",
+      "subtitle_it": "borgo, lungolago e giorni di festa.",
+      "title_en": "Where to park in Castel Gandolfo",
+      "subtitle_en": "old town, lakeside and holidays.",
+      "hook_it": "Parcheggi vicino al borgo e sul lungolago, tariffe, zone a traffico limitato e cosa cambia nelle domeniche dell'Angelus e d'estate.",
+      "hook_en": "Car parks near the old town and on the lakeside, prices, restricted traffic zones and what changes on Angelus Sundays and in summer.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, tree-lined lakeside road with parked vintage cars under umbrella pines, summer morning",
+      "reading_min": 5
     },
     {
       "slug": "domenica-perfetta-castel-gandolfo",
@@ -78,17 +148,18 @@
       "reading_min": 6
     },
     {
-      "slug": "trattato-1929-vaticano",
-      "category": "focus",
-      "cat_label": "Focus · Diritto",
-      "title_it": "Cosa significa extraterritorialità",
-      "subtitle_it": "il Palazzo secondo il diritto internazionale.",
-      "title_en": "What extraterritoriality means",
-      "subtitle_en": "the Palace under international law.",
-      "hook_it": "Il Palazzo Apostolico è territorio dello Stato Città del Vaticano anche se è a 30 km da Roma. Come funziona giuridicamente Castel Gandolfo.",
-      "hook_en": "The Apostolic Palace is territory of the Vatican City State even though it is 30 km from Rome. How Castel Gandolfo works legally.",
-      "image_prompt": "editorial photography, warm palette, no people, vatican coat of arms carved in stone above baroque palace doorway, warm afternoon light, symbolic architectural detail",
-      "reading_min": 7
+      "slug": "castel-gandolfo-gratis",
+      "category": "guida",
+      "cat_label": "Guide · Pratico",
+      "seo_keyword": "castel gandolfo cosa vedere gratis",
+      "title_it": "Castel Gandolfo gratis",
+      "subtitle_it": "cosa vedere senza biglietto.",
+      "title_en": "Castel Gandolfo for free",
+      "subtitle_en": "what to see without a ticket.",
+      "hook_it": "Piazza della Libertà, la Collegiata del Bernini, i belvedere sul cratere, i ninfei romani lungo la strada del lago: una giornata intera senza spendere un euro d'ingresso.",
+      "hook_en": "Piazza della Libertà, Bernini's church, the viewpoints over the crater, the Roman nymphaea on the lake road: a full day without paying a single entrance fee.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, panoramic terrace balustrade overlooking a deep blue crater lake, late afternoon",
+      "reading_min": 6
     },
     {
       "slug": "primavera-fioriture-castelli",
@@ -104,42 +175,31 @@
       "reading_min": 5
     },
     {
-      "slug": "eventi-luglio-agosto-2026",
-      "category": "attualita",
-      "cat_label": "Eventi · Cartellone",
-      "title_it": "Cosa è stato luglio 2026",
-      "subtitle_it": "il mese del ritorno del Papa.",
-      "title_en": "What July 2026 was",
-      "subtitle_en": "the month of the Pope's return.",
-      "hook_it": "Bilancio del mese più importante degli ultimi dodici anni. Presenze, eventi, momenti da ricordare.",
-      "hook_en": "A review of the most important month of the last twelve years. Attendance, events, moments to remember.",
-      "image_prompt": "editorial photography, warm palette, no people, panoramic view of piazza della liberta at golden hour, empty square with baroque church and papal palace, italian summer light",
-      "reading_min": 6
+      "slug": "dintorni-castelli-romani",
+      "category": "guida",
+      "cat_label": "Guide · Dintorni",
+      "seo_keyword": "castel gandolfo cosa vedere nei dintorni",
+      "title_it": "Nei dintorni",
+      "subtitle_it": "Albano, Ariccia, Nemi e Frascati in giornata.",
+      "title_en": "Around Castel Gandolfo",
+      "subtitle_en": "Albano, Ariccia, Nemi and Frascati in a day.",
+      "hook_it": "Quattro borghi dei Castelli Romani a meno di mezz'ora: cosa vedere, come spostarsi senza auto e come abbinarli a una visita a Castel Gandolfo.",
+      "hook_en": "Four Castelli Romani towns less than half an hour away: what to see, how to get around without a car and how to combine them with a visit to Castel Gandolfo.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, rolling hills with vineyards and small hilltop towns, second crater lake in the distance, golden hour",
+      "reading_min": 7
     },
     {
-      "slug": "hadrian-tivoli-connection",
-      "category": "storia",
-      "cat_label": "Storia · Antichità",
-      "title_it": "Adriano a Castel Gandolfo",
-      "subtitle_it": "l'imperatore in attesa di Tivoli.",
-      "title_en": "Hadrian at Castel Gandolfo",
-      "subtitle_en": "the emperor waiting for Tivoli.",
-      "hook_it": "Tra il 117 e il 138 d.C. Adriano soggiornò più volte nella villa di Domiziano in attesa che venisse ultimata la sua residenza a Tivoli.",
-      "hook_en": "Between 117 and 138 AD Hadrian stayed several times at Domitian's villa while waiting for his own residence at Tivoli to be completed.",
-      "image_prompt": "editorial photography, warm palette, no people, ancient roman ruins with column bases and marble fragments in italian countryside, warm morning light, umbrella pines in background",
-      "reading_min": 6
-    },
-    {
-      "slug": "belvedere-terrazza-panoramica",
-      "category": "focus",
-      "cat_label": "Focus · Belvedere",
-      "title_it": "Il Belvedere del Palazzo",
-      "subtitle_it": "la vista che i Papi guardavano.",
-      "title_en": "The Palace Belvedere",
-      "subtitle_en": "the view the Popes looked at.",
-      "hook_it": "Il lago, i Castelli, il mare in fondo all'orizzonte. Cosa vedeva chi si affacciava dalla terrazza papale.",
-      "hook_en": "The lake, the Castelli, the sea on the far horizon. What one saw from the papal terrace.",
-      "image_prompt": "editorial photography, warm palette, no people, panoramic view from historic terrace over Lake Albano at sunset, distant Rome skyline, warm evening light, italian countryside",
+      "slug": "aperitivo-vista-lago",
+      "category": "guida",
+      "cat_label": "Guide · Tavola",
+      "seo_keyword": "castel gandolfo aperitivo vista lago",
+      "title_it": "Aperitivo vista lago",
+      "subtitle_it": "terrazze e tramonti sul cratere.",
+      "title_en": "Aperitivo with a lake view",
+      "subtitle_en": "terraces and sunsets over the crater.",
+      "hook_it": "Le terrazze del borgo e del lungolago dove fermarsi all'ora del tramonto, con vino dei Castelli e vista sul Lago Albano.",
+      "hook_en": "The terraces in the old town and on the lakeside where to stop at sunset, with Castelli wine and a view of Lake Albano.",
+      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, two wine glasses on a stone terrace table, crater lake at sunset in the background, shallow depth of field",
       "reading_min": 5
     }
   ],

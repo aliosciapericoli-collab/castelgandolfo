@@ -1,18 +1,77 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog/pesche-castelgandolfo",
+      "destination": "/blog/pesche-castel-gandolfo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pesche-castelgandolfo.html",
+      "destination": "/blog/pesche-castel-gandolfo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lago-albano-vulcanico",
+      "destination": "/blog/lago-vulcanico-geologia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lago-albano-vulcanico.html",
+      "destination": "/blog/lago-vulcanico-geologia",
+      "permanent": true
+    },
+    {
+      "source": "/en/magazine",
+      "destination": "/en/blog",
+      "permanent": true
+    },
+    {
+      "source": "/en/magazine/:path*",
+      "destination": "/en/blog",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/index",
+      "destination": "/en",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)\\.(png|jpg|jpeg|webp|svg|ico|woff2|css|js)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)\\.html",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(sitemap.xml|feed.xml|en/feed.xml|robots.txt)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]
