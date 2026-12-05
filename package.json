@@ -7,8 +7,5 @@
   },
   "dependencies": {
     "sharp": "^0.34.0"
-  },
-  "engines": {
-    "node": ">=20"
   }
 }
