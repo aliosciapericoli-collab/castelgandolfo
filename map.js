@@ -100,6 +100,13 @@
     } catch (e) { return false; }
   }
 
+  // Tooltip dei marker: testo semplice con le lettere accentate (&agrave; -> à)
+  function decodeEntities(html) {
+    var t = document.createElement('textarea');
+    t.innerHTML = html;
+    return t.value;
+  }
+
   function isDark() {
     return document.documentElement.getAttribute('data-theme') === 'dark';
   }
@@ -176,7 +183,7 @@
 
       var group = L.featureGroup();
       points.forEach(function (p) {
-        var m = L.marker([p.lat, p.lng], { icon: icon(COL[p.type]), title: p.title.replace(/&[^;]+;/g, '') });
+        var m = L.marker([p.lat, p.lng], { icon: icon(COL[p.type]), title: decodeEntities(p.title) });
         m.bindPopup(
           '<div style="font-family:Inter, system-ui, sans-serif; max-width:230px">' +
             '<strong style="display:block; font-size:0.95rem; color:#28251D; margin-bottom:4px">' + p.title + '</strong>' +
