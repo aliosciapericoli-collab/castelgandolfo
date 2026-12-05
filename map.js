@@ -132,23 +132,37 @@
       .then(function () {
         if (!L.maplibreGL) throw new Error('maplibre-gl-leaflet non disponibile');
         var layer = L.maplibreGL({ style: isDark() ? STYLE_DARK : STYLE_LIGHT, attribution: ATTRIBUTION }).addTo(map);
+        var gl = layer.getMaplibreMap();
+        // Gli errori di stile/tile di MapLibre arrivano come eventi, non come eccezioni:
+        // se lo stile non si carica (o la mappa non è pronta entro 12 s) si passa a OpenStreetMap.
+        var styleLoaded = false, ready = false, fellBack = false;
+        var fallback = function () {
+          if (fellBack || ready) return;
+          fellBack = true;
+          try { map.removeLayer(layer); } catch (e) {}
+          rasterFallback(map);
+        };
+        gl.on('style.load', function () { styleLoaded = true; });
+        gl.on('load', function () { ready = true; });
+        gl.on('error', function () { if (!styleLoaded) fallback(); });
+        setTimeout(function () { if (!styleLoaded) fallback(); }, 12000);
         // Etichette in italiano (gli stili OpenFreeMap usano i nomi inglesi dove esistono)
-        try {
-          var gl = layer.getMaplibreMap();
-          var localize = function () {
+        var localize = function () {
+          try {
             (gl.getStyle().layers || []).forEach(function (ly) {
               if (ly.type === 'symbol' && ly.layout && ly.layout['text-field'] &&
                   JSON.stringify(ly.layout['text-field']).indexOf('name') !== -1) {
                 gl.setLayoutProperty(ly.id, 'text-field', ['coalesce', ['get', 'name:it'], ['get', 'name']]);
               }
             });
-          };
-          gl.on('style.load', localize);
-          if (gl.isStyleLoaded()) localize();
-        } catch (e) {}
+          } catch (e) {}
+        };
+        gl.on('style.load', localize);
+        if (gl.isStyleLoaded()) { styleLoaded = true; localize(); }
         // Segue il cambio di tema chiaro/scuro del sito
         new MutationObserver(function () {
-          try { layer.getMaplibreMap().setStyle(isDark() ? STYLE_DARK : STYLE_LIGHT); } catch (e) {}
+          if (fellBack) return;
+          try { gl.setStyle(isDark() ? STYLE_DARK : STYLE_LIGHT); } catch (e) {}
         }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
         return layer;
       })
