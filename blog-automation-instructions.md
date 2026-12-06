@@ -5,6 +5,17 @@ Ad ogni esecuzione (ogni 4 giorni), pubblichi 1 nuovo articolo del blog di caste
 
 ## Passi (nell'ordine esatto)
 
+### 0. Allinea la copia locale (sempre, prima di tutto)
+```
+cd /home/user/workspace/castel-gandolfo-site
+git fetch origin main
+git status --short
+git pull --rebase origin main
+```
+Il sito viene modificato anche fuori dalla rubrica (SEO, logo, mappa): senza questo passo l'articolo verrebbe scritto su una versione vecchia e il push finale verrebbe rifiutato. Se `git status` mostra modifiche locali non tue, NON scartarle e NON forzare nulla: fermati e segnala.
+
+**Mai** usare `git push --force`, `git push -f` o `git reset --hard` verso `origin/main`: cancellerebbero le modifiche fatte da altri. Se il push del passo 8 viene rifiutato, ripeti `git pull --rebase origin main` e poi `git push origin main`.
+
 ### 1. Leggi il backlog
 ```
 read /home/user/workspace/castel-gandolfo-site/blog-backlog.json
@@ -19,7 +30,7 @@ Usa il tool `generate_image` (via exec: `await tools.generate_image({prompt, fil
 **Palette obbligatoria del sito:** warm, editorial, terracotta #B4441F, cream #F5EEDD, sage/lake teal #1F5F73, ink #2A1F14. Formato 16:9. Modello: `nano_banana_2`.
 
 ### 3. Scrivi l'articolo IT
-Crea `/home/user/workspace/castel-gandolfo-site/blog/<slug>.html` seguendo ESATTAMENTE la struttura del template `ritorno-papa-leone-xiv.html`. Lunghezza: 700-900 parole, 4-5 paragrafi con 2-3 sottotitoli h2, 1 pull-quote opzionale.
+Crea `/home/user/workspace/castel-gandolfo-site/blog/<slug>.html` seguendo ESATTAMENTE la struttura del template `ritorno-papa-leone-xiv.html`. Copia `<head>` (icone comprese) e header con il marchio così come sono nel template, senza ridisegnarli né cambiarne i percorsi. Lunghezza: 700-900 parole, 4-5 paragrafi con 2-3 sottotitoli h2, 1 pull-quote opzionale.
 
 **CRITICO — Script JS:** NON scrivere script inline. Includi SOLO `<script src="../app.js" defer></script>` prima di `</body>`. Il file `app.js` gestisce reveal (classe `.in-view`, non `.is-visible`), theme toggle e menu mobile. Uno script inline sbagliato rende invisibile TUTTO il contenuto (`.reveal { opacity: 0 }`). EN mirror usa `../../app.js`.
 
