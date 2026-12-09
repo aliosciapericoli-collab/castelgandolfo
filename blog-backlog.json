@@ -49,23 +49,10 @@
     "gennaio-freddo-lago",
     "papa-pio-xi-lateran",
     "sfollati-guerra-ville-pontificie",
-    "cammino-pellegrino-albano"
+    "cammino-pellegrino-albano",
+    "lago-albano-sicurezza-bagno"
   ],
   "queue": [
-    {
-      "slug": "lago-albano-sicurezza-bagno",
-      "category": "focus",
-      "cat_label": "Focus · Lago",
-      "seo_keyword": "lago di castel gandolfo pericoloso",
-      "title_it": "Il Lago Albano è pericoloso?",
-      "subtitle_it": "profondità, acqua fredda e regole per un bagno sicuro.",
-      "title_en": "Is Lake Albano dangerous?",
-      "subtitle_en": "depth, cold water and rules for a safe swim.",
-      "hook_it": "Niente onde né correnti, ma un cratere profondo 168 metri. Cosa sapere prima di entrare in acqua, con le regole dell'ordinanza e i consigli pratici.",
-      "hook_en": "No waves or currents, but a crater 168 metres deep. What to know before you get in the water, with the bathing rules and practical advice.",
-      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, calm volcanic crater lake shore in early morning, clear shallow water turning deep blue, wooden pier, soft mist",
-      "reading_min": 6
-    },
     {
       "slug": "gandolfi-1200-castello",
       "category": "storia",
@@ -203,5 +190,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "guida"
+  "last_published_category": "focus"
 }
