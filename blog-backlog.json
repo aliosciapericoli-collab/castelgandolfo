@@ -50,22 +50,10 @@
     "papa-pio-xi-lateran",
     "sfollati-guerra-ville-pontificie",
     "cammino-pellegrino-albano",
-    "lago-albano-sicurezza-bagno"
+    "lago-albano-sicurezza-bagno",
+    "gandolfi-1200-castello"
   ],
   "queue": [
-    {
-      "slug": "gandolfi-1200-castello",
-      "category": "storia",
-      "cat_label": "Storia · Medioevo",
-      "title_it": "1200 — i Gandolfi",
-      "subtitle_it": "il castello genovese sulla collina.",
-      "title_en": "1200 — the Gandolfi family",
-      "subtitle_en": "the Genoese castle on the hill.",
-      "hook_it": "Come una famiglia di mercanti genovesi diede il nome a un borgo del Lazio. E cosa resta oggi del loro castello.",
-      "hook_en": "How a family of Genoese merchants gave their name to a village in Lazio. And what remains today of their castle.",
-      "image_prompt": "editorial photography, warm palette, no people, medieval fortress ruins on hilltop at golden hour, textured stone walls, cypress trees, evocative atmospheric perspective",
-      "reading_min": 6
-    },
     {
       "slug": "papa-leone-castel-gandolfo-visita",
       "category": "attualita",
@@ -190,5 +178,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "focus"
+  "last_published_category": "storia"
 }
