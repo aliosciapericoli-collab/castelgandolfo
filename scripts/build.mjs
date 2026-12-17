@@ -9,7 +9,9 @@
 //  - canonical, hreflang IT/EN, og:url coerenti con gli URL reali
 //  - tag Open Graph / Twitter e dati strutturati (BlogPosting + BreadcrumbList) per gli articoli
 //  - immagini WebP responsive (srcset, width/height) quando la versione WebP esiste
-// E poi genera sitemap.xml (tutte le pagine, articoli compresi) e i feed RSS.
+//  - script di Vercel Web Analytics su ogni pagina (misura del traffico, senza cookie)
+// E poi genera sitemap.xml (tutte le pagine, articoli compresi) e i feed RSS, e nei deploy di
+// produzione segnala via IndexNow le pagine cambiate (chiave nel file <32 cifre esadecimali>.txt).
 //
 // Regola d'oro: il build non deve mai fallire per colpa di una pagina. Ogni errore su una
 // pagina viene registrato e la pagina viene pubblicata così com'è.
@@ -421,6 +423,11 @@ async function main() {
         const h = assetHash(u);
         return h ? `${a}="${u}?v=${h}"` : all;
       });
+      // misura del traffico: Vercel Web Analytics (senza cookie), su tutte le pagine
+      // comprese quelle che la rubrica automatica pubblicherà in futuro
+      if (!/\/_vercel\/insights\/script\.js/.test(html)) {
+        html = html.replace(/<\/body>/i, '<script defer src="/_vercel/insights/script.js"></script>\n</body>');
+      }
       pg.title = title;
       pg.desc = decode(desc);
       pg.ogImage = ogImage;
@@ -468,7 +475,57 @@ async function main() {
   }
 
   console.log(`pagine: ${pages.size} · coppie IT/EN: ${[...pages.values()].filter((p) => p.pair).length / 2} · articoli: ${[...pages.values()].filter((p) => p.isPost).length}`);
+
+  // 7. IndexNow (Bing, Yandex, Seznam, Naver): ultimo passo, così il sito va online pochi secondi dopo
+  await pingIndexNow(pages);
+
   if (warnings.length) console.log('avvisi:\n - ' + [...new Set(warnings)].join('\n - '));
+}
+
+// ---------------------------------------------------------------- IndexNow
+// Solo nei deploy di produzione su Vercel. Invia le pagine cambiate nell'ultimo commit
+// (articolo nuovo, card del blog, pagina corretta); al primo deploy con la chiave, tutto il sito.
+// Non blocca mai il build: qualunque errore diventa un avviso.
+async function pingIndexNow(pages) {
+  if (process.env.VERCEL_ENV !== 'production') return;
+  try {
+    const keyFile = fs.readdirSync(ROOT).find((f) => /^[0-9a-f]{32}\.txt$/.test(f));
+    if (!keyFile) return;
+    const key = keyFile.slice(0, -4);
+    if (read(path.join(ROOT, keyFile)).trim() !== key) { warn('IndexNow: il file chiave non contiene la chiave'); return; }
+
+    let changed = null;
+    try {
+      changed = execFileSync('git', ['diff', '--name-only', 'HEAD~1', 'HEAD'], { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'] })
+        .toString().split('\n').filter(Boolean);
+    } catch { /* clone senza il commit precedente: si usano le date */ }
+
+    let paths;
+    if (changed && changed.includes(keyFile)) {
+      paths = [...pages.keys()];
+    } else if (changed) {
+      paths = changed.filter((f) => f.endsWith('.html')).map(fileToPath).filter((p) => pages.has(p));
+    } else {
+      const since = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+      paths = [...pages.values()].filter((pg) => pg.modified && pg.modified >= since).map((pg) => pg.p);
+    }
+    const urlList = [...new Set(paths)].map(absUrl).slice(0, 10000);
+    if (!urlList.length) { console.log('IndexNow: nessuna pagina cambiata'); return; }
+
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 8000);
+    const res = await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: new URL(SITE).host, key, keyLocation: `${SITE}/${keyFile}`, urlList }),
+      signal: ctrl.signal
+    });
+    clearTimeout(timer);
+    console.log(`IndexNow: ${urlList.length} URL inviati, risposta ${res.status}`);
+    if (res.status >= 400) warn(`IndexNow: risposta ${res.status}`);
+  } catch (e) {
+    warn(`IndexNow non inviato: ${e.message}`);
+  }
 }
 
 main().catch((e) => {
