@@ -858,6 +858,10 @@ section { padding-block: clamp(var(--space-16), 8vw, var(--space-32)); }
 .prose a { color: var(--color-primary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .prose a:hover { color: var(--color-primary-hover); }
 
+/* link nel testo delle pagine guida e delle FAQ */
+.faq-content a, .text-links a:not(.btn) { color: var(--color-primary); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.faq-content a:hover, .text-links a:not(.btn):hover { color: var(--color-primary-hover); }
+
 /* ============ FAQ / ACCORDION ============ */
 
 .faq-list { max-width: 68ch; margin: 0 auto; }
