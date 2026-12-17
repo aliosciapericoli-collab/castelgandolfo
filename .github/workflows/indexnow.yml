@@ -1,0 +1,27 @@
+# Dopo ogni pubblicazione in produzione su Vercel (stato "success" del deploy GitHub "Production"
+# creato da Vercel), segnala a IndexNow le pagine cambiate. Vedi scripts/indexnow.mjs.
+name: IndexNow
+
+on: deployment_status
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  indexnow:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs
