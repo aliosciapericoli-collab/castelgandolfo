@@ -51,23 +51,10 @@
     "sfollati-guerra-ville-pontificie",
     "cammino-pellegrino-albano",
     "lago-albano-sicurezza-bagno",
-    "gandolfi-1200-castello"
+    "gandolfi-1200-castello",
+    "papa-leone-castel-gandolfo-visita"
   ],
   "queue": [
-    {
-      "slug": "papa-leone-castel-gandolfo-visita",
-      "category": "attualita",
-      "cat_label": "Attualità · Papa",
-      "seo_keyword": "papa leone xiv castel gandolfo",
-      "title_it": "Leone XIV a Castel Gandolfo",
-      "subtitle_it": "come vedere il Papa, Angelus e soggiorni.",
-      "title_en": "Leo XIV in Castel Gandolfo",
-      "subtitle_en": "how to see the Pope, Angelus and stays.",
-      "hook_it": "Il ritorno dei Papi al borgo: quando Leone XIV è a Castel Gandolfo, dove si tiene l'Angelus, come arrivare in piazza e cosa resta aperto ai visitatori.",
-      "hook_en": "The Popes are back in town: when Leo XIV stays in Castel Gandolfo, where the Angelus is held, how to reach the square and what stays open to visitors.",
-      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, baroque square with fountain and papal palace facade at morning light, empty, soft shadows",
-      "reading_min": 6
-    },
     {
       "slug": "castel-gandolfo-in-un-giorno",
       "category": "guida",
@@ -178,5 +165,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "storia"
+  "last_published_category": "attualita"
 }
