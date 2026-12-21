@@ -9,7 +9,9 @@
 //  - canonical, hreflang IT/EN, og:url coerenti con gli URL reali
 //  - tag Open Graph / Twitter e dati strutturati (BlogPosting + BreadcrumbList) per gli articoli
 //  - immagini WebP responsive (srcset, width/height) quando la versione WebP esiste
+//  - script di Vercel Web Analytics su ogni pagina (misura del traffico, senza cookie)
 // E poi genera sitemap.xml (tutte le pagine, articoli compresi) e i feed RSS.
+// L'invio a IndexNow avviene dopo la pubblicazione: .github/workflows/indexnow.yml
 //
 // Regola d'oro: il build non deve mai fallire per colpa di una pagina. Ogni errore su una
 // pagina viene registrato e la pagina viene pubblicata così com'è.
@@ -421,6 +423,11 @@ async function main() {
         const h = assetHash(u);
         return h ? `${a}="${u}?v=${h}"` : all;
       });
+      // misura del traffico: Vercel Web Analytics (senza cookie), su tutte le pagine
+      // comprese quelle che la rubrica automatica pubblicherà in futuro
+      if (!/\/_vercel\/insights\/script\.js/.test(html)) {
+        html = html.replace(/<\/body>/i, '<script defer src="/_vercel/insights/script.js"></script>\n</body>');
+      }
       pg.title = title;
       pg.desc = decode(desc);
       pg.ogImage = ogImage;
