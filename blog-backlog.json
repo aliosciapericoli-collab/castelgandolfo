@@ -52,23 +52,10 @@
     "cammino-pellegrino-albano",
     "lago-albano-sicurezza-bagno",
     "gandolfi-1200-castello",
-    "papa-leone-castel-gandolfo-visita"
+    "papa-leone-castel-gandolfo-visita",
+    "castel-gandolfo-in-un-giorno"
   ],
   "queue": [
-    {
-      "slug": "castel-gandolfo-in-un-giorno",
-      "category": "guida",
-      "cat_label": "Guide · Itinerari",
-      "seo_keyword": "castel gandolfo cosa vedere in un giorno",
-      "title_it": "Castel Gandolfo in un giorno",
-      "subtitle_it": "l'itinerario a piedi, ora per ora.",
-      "title_en": "Castel Gandolfo in one day",
-      "subtitle_en": "the walking itinerary, hour by hour.",
-      "hook_it": "Dal treno al tramonto sul cratere: Palazzo Apostolico, giardini, piazza del Bernini, pranzo e discesa al lago. Tempi, biglietti e varianti per una giornata sola.",
-      "hook_en": "From the train to sunset over the crater: Apostolic Palace, gardens, Bernini's square, lunch and the walk down to the lake. Times, tickets and options for a single day.",
-      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, hilltop village street with stone houses opening onto a view of a crater lake, afternoon light",
-      "reading_min": 8
-    },
     {
       "slug": "belvedere-terrazza-panoramica",
       "category": "focus",
@@ -165,5 +152,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "attualita"
+  "last_published_category": "guida"
 }
