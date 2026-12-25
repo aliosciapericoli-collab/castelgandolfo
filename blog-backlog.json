@@ -53,22 +53,10 @@
     "lago-albano-sicurezza-bagno",
     "gandolfi-1200-castello",
     "papa-leone-castel-gandolfo-visita",
-    "castel-gandolfo-in-un-giorno"
+    "castel-gandolfo-in-un-giorno",
+    "belvedere-terrazza-panoramica"
   ],
   "queue": [
-    {
-      "slug": "belvedere-terrazza-panoramica",
-      "category": "focus",
-      "cat_label": "Focus · Belvedere",
-      "title_it": "Il Belvedere del Palazzo",
-      "subtitle_it": "la vista che i Papi guardavano.",
-      "title_en": "The Palace Belvedere",
-      "subtitle_en": "the view the Popes looked at.",
-      "hook_it": "Il lago, i Castelli, il mare in fondo all'orizzonte. Cosa vedeva chi si affacciava dalla terrazza papale.",
-      "hook_en": "The lake, the Castelli, the sea on the far horizon. What one saw from the papal terrace.",
-      "image_prompt": "editorial photography, warm palette, no people, panoramic view from historic terrace over Lake Albano at sunset, distant Rome skyline, warm evening light, italian countryside",
-      "reading_min": 5
-    },
     {
       "slug": "parcheggi-castel-gandolfo",
       "category": "guida",
@@ -152,5 +140,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "guida"
+  "last_published_category": "focus"
 }
