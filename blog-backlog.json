@@ -54,23 +54,10 @@
     "gandolfi-1200-castello",
     "papa-leone-castel-gandolfo-visita",
     "castel-gandolfo-in-un-giorno",
-    "belvedere-terrazza-panoramica"
+    "belvedere-terrazza-panoramica",
+    "parcheggi-castel-gandolfo"
   ],
   "queue": [
-    {
-      "slug": "parcheggi-castel-gandolfo",
-      "category": "guida",
-      "cat_label": "Guide · Pratico",
-      "seo_keyword": "castel gandolfo dove parcheggiare",
-      "title_it": "Dove parcheggiare a Castel Gandolfo",
-      "subtitle_it": "borgo, lungolago e giorni di festa.",
-      "title_en": "Where to park in Castel Gandolfo",
-      "subtitle_en": "old town, lakeside and holidays.",
-      "hook_it": "Parcheggi vicino al borgo e sul lungolago, tariffe, zone a traffico limitato e cosa cambia nelle domeniche dell'Angelus e d'estate.",
-      "hook_en": "Car parks near the old town and on the lakeside, prices, restricted traffic zones and what changes on Angelus Sundays and in summer.",
-      "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, tree-lined lakeside road with parked vintage cars under umbrella pines, summer morning",
-      "reading_min": 5
-    },
     {
       "slug": "domenica-perfetta-castel-gandolfo",
       "category": "guida",
@@ -138,7 +125,72 @@
       "hook_en": "The terraces in the old town and on the lakeside where to stop at sunset, with Castelli wine and a view of Lake Albano.",
       "image_prompt": "editorial photography, warm palette terracotta cream lake teal, no people, two wine glasses on a stone terrace table, crater lake at sunset in the background, shallow depth of field",
       "reading_min": 5
+    },
+    {
+      "slug": "olimpiadi-1960-canottaggio-lago",
+      "category": "storia",
+      "cat_label": "Storia · Sport",
+      "title_it": "Roma 1960, le Olimpiadi sul lago",
+      "subtitle_it": "quando il canottaggio scese nel cratere.",
+      "title_en": "Rome 1960, the Olympics on the lake",
+      "subtitle_en": "when rowing came down into the crater.",
+      "hook_it": "Le gare olimpiche di canottaggio e canoa dei Giochi di Roma 1960 si disputarono sul lago Albano: il campo di regata, le opere costruite sulla riva e che cosa ne resta oggi, dal piazzale dei Giochi Olimpici in poi.",
+      "hook_en": "The rowing and canoeing events of the Rome 1960 Games were held on Lake Albano: the regatta course, the works built on the shore and what remains of them today.",
+      "image_prompt": "calm volcanic crater lake with long straight lines of lane buoys stretching across the water and an empty wooden rowing boat resting at a small jetty, wooded crater rim with a hilltop town, gouache illustration, clearly an illustration not a photo, warm palette terracotta cream sage lake teal, no people",
+      "reading_min": 5
+    },
+    {
+      "slug": "collegiata-san-tommaso-bernini",
+      "category": "focus",
+      "cat_label": "Focus · Arte",
+      "title_it": "La Collegiata del Bernini",
+      "subtitle_it": "San Tommaso da Villanova in piazza della Libertà.",
+      "title_en": "Bernini's Collegiate Church",
+      "subtitle_en": "San Tommaso da Villanova on Piazza della Libertà.",
+      "hook_it": "Costruita tra il 1658 e il 1661 da Gian Lorenzo Bernini per Alessandro VII: la pianta a croce greca, la cupola, le opere all'interno e il dialogo con il Palazzo sulla stessa piazza.",
+      "hook_en": "Built between 1658 and 1661 by Gian Lorenzo Bernini for Alexander VII: the Greek-cross plan, the dome, the works inside and its dialogue with the Palace on the same square.",
+      "image_prompt": "baroque church with a central dome and small lantern on a sunny Italian piazza with a stone fountain, seen from a low angle, gouache illustration, clearly an illustration not a photo, warm palette terracotta cream sage lake teal, no people",
+      "reading_min": 5
+    },
+    {
+      "slug": "ville-pontificie-calendario-2027",
+      "category": "attualita",
+      "cat_label": "Attualità · Visite",
+      "title_it": "Ville Pontificie, cosa aprire nel 2027",
+      "subtitle_it": "Palazzo, giardini e cupole mese per mese.",
+      "title_en": "Papal Villas: what's open in 2027",
+      "subtitle_en": "Palace, gardens and domes month by month.",
+      "hook_it": "Il calendario ufficiale dei Musei Vaticani per il Palazzo Apostolico, i giardini di Villa Barberini e le cupole della Specola: giorni di apertura, chiusure stagionali e periodi in cui il Papa è in residenza.",
+      "hook_en": "The Vatican Museums' official calendar for the Apostolic Palace, the Villa Barberini gardens and the Observatory domes: opening days, seasonal closures and periods when the Pope is in residence.",
+      "image_prompt": "formal Italian garden with clipped box hedges and gravel paths leading to a stone balustrade, umbrella pines beyond, early spring light, gouache illustration, clearly an illustration not a photo, warm palette terracotta cream sage lake teal, no people",
+      "reading_min": 5
+    },
+    {
+      "slug": "benedetto-xvi-28-febbraio-2013",
+      "category": "storia",
+      "cat_label": "Storia · Papi",
+      "title_it": "28 febbraio 2013, l'ultimo saluto",
+      "subtitle_it": "Benedetto XVI alla finestra di Castel Gandolfo.",
+      "title_en": "28 February 2013, the last greeting",
+      "subtitle_en": "Benedict XVI at the window of Castel Gandolfo.",
+      "hook_it": "Il giorno della rinuncia Benedetto XVI lasciò il Vaticano in elicottero e si affacciò dal balcone del Palazzo di Castel Gandolfo: le sue parole, la chiusura del portone alle 20 e i mesi trascorsi qui prima del ritorno a Roma.",
+      "hook_en": "On the day his resignation took effect Benedict XVI left the Vatican by helicopter and appeared on the balcony of the Palace in Castel Gandolfo: his words, the closing of the doors at 8 pm and the months he spent here before returning to Rome.",
+      "image_prompt": "facade of a stately palace on a quiet piazza at dusk with a single lit balcony window and closed wooden main doors, empty square, gouache illustration, clearly an illustration not a photo, warm palette terracotta cream sage lake teal, no people",
+      "reading_min": 5
+    },
+    {
+      "slug": "ninfei-lago-dorico-bergantino",
+      "category": "focus",
+      "cat_label": "Focus · Archeologia",
+      "title_it": "I ninfei sul lago",
+      "subtitle_it": "Dorico e Bergantino, le grotte di Domiziano.",
+      "title_en": "The nymphaea on the lake",
+      "subtitle_en": "Dorico and Bergantino, Domitian's grottoes.",
+      "hook_it": "Lungo via dei Pescatori due ninfei scavati nella roccia del cratere, il Dorico e il Bergantino detto Bagni di Diana: a cosa servivano nella villa di Domiziano e come si vedono oggi.",
+      "hook_en": "Along Via dei Pescatori two nymphaea carved into the crater rock, the Doric and the Bergantino known as the Baths of Diana: what they were for in Domitian's villa and how to see them today.",
+      "image_prompt": "ancient Roman grotto carved into volcanic rock at the edge of a lake, arched opening with ivy and ferns, still water outside, gouache illustration, clearly an illustration not a photo, warm palette terracotta cream sage lake teal, no people",
+      "reading_min": 5
     }
   ],
-  "last_published_category": "focus"
+  "last_published_category": "guida"
 }
