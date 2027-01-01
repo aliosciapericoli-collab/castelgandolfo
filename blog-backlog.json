@@ -55,7 +55,8 @@
     "papa-leone-castel-gandolfo-visita",
     "castel-gandolfo-in-un-giorno",
     "belvedere-terrazza-panoramica",
-    "parcheggi-castel-gandolfo"
+    "parcheggi-castel-gandolfo",
+    "olimpiadi-1960-canottaggio-lago"
   ],
   "queue": [
     {
@@ -127,19 +128,6 @@
       "reading_min": 5
     },
     {
-      "slug": "olimpiadi-1960-canottaggio-lago",
-      "category": "storia",
-      "cat_label": "Storia · Sport",
-      "title_it": "Roma 1960, le Olimpiadi sul lago",
-      "subtitle_it": "quando il canottaggio scese nel cratere.",
-      "title_en": "Rome 1960, the Olympics on the lake",
-      "subtitle_en": "when rowing came down into the crater.",
-      "hook_it": "Le gare olimpiche di canottaggio e canoa dei Giochi di Roma 1960 si disputarono sul lago Albano: il campo di regata, le opere costruite sulla riva e che cosa ne resta oggi, dal piazzale dei Giochi Olimpici in poi.",
-      "hook_en": "The rowing and canoeing events of the Rome 1960 Games were held on Lake Albano: the regatta course, the works built on the shore and what remains of them today.",
-      "image_prompt": "calm volcanic crater lake with long straight lines of lane buoys stretching across the water and an empty wooden rowing boat resting at a small jetty, wooded crater rim with a hilltop town, gouache illustration, clearly an illustration not a photo, warm palette terracotta cream sage lake teal, no people",
-      "reading_min": 5
-    },
-    {
       "slug": "collegiata-san-tommaso-bernini",
       "category": "focus",
       "cat_label": "Focus · Arte",
@@ -192,5 +180,5 @@
       "reading_min": 5
     }
   ],
-  "last_published_category": "guida"
+  "last_published_category": "storia"
 }
